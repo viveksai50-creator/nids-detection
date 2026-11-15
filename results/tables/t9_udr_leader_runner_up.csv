@@ -1,0 +1,8 @@
+family,best_model,best_mean_udr,runner_up_model,runner_up_mean_udr,lead_pp
+Botnet,rf,0.9651,xgb,0.9253,3.99
+BruteForce,rf,0.7142,xgb,0.0819,63.23
+DDoS,rf,1.0,xgb,1.0,0.0
+DoS,xgb,0.9969,scarf,0.8711,12.58
+Infiltration,rf,0.9444,scarf,0.8056,13.89
+PortScan,rf,0.52,ae,0.3785,14.15
+WebAttack,rf,0.9359,scarf,0.875,6.09

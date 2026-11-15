@@ -1,0 +1,149 @@
+{
+  "analysis_status": "exploratory_only",
+  "limitation": "The frozen Tier-A scope has three seeds; the confirmatory plan specified five seeds.",
+  "metric": "udr@0.01",
+  "per_family": {
+    "Botnet": {
+      "friedman": {
+        "n_blocks": 3,
+        "n_models": 5,
+        "statistic": 12.000000000000002,
+        "p_value": 0.017351265236664495,
+        "mean_rank": {
+          "rf": 1.0,
+          "xgb": 2.0,
+          "ae": 4.0,
+          "iforest": 4.0,
+          "scarf": 4.0
+        }
+      }
+    },
+    "BruteForce": {
+      "friedman": {
+        "n_blocks": 3,
+        "n_models": 5,
+        "statistic": 12.0,
+        "p_value": 0.01735126523666451,
+        "mean_rank": {
+          "rf": 1.0,
+          "xgb": 2.0,
+          "scarf": 3.0,
+          "ae": 4.0,
+          "iforest": 5.0
+        }
+      }
+    },
+    "DDoS": {
+      "friedman": {
+        "n_blocks": 3,
+        "n_models": 5,
+        "statistic": 12.000000000000007,
+        "p_value": 0.01735126523666446,
+        "mean_rank": {
+          "rf": 1.5,
+          "xgb": 1.5,
+          "scarf": 3.0,
+          "ae": 4.0,
+          "iforest": 5.0
+        }
+      }
+    },
+    "DoS": {
+      "friedman": {
+        "n_blocks": 3,
+        "n_models": 5,
+        "statistic": 12.0,
+        "p_value": 0.01735126523666451,
+        "mean_rank": {
+          "xgb": 1.0,
+          "scarf": 2.0,
+          "rf": 3.0,
+          "ae": 4.0,
+          "iforest": 5.0
+        }
+      }
+    },
+    "Infiltration": {
+      "friedman": {
+        "n_blocks": 3,
+        "n_models": 5,
+        "statistic": 9.866666666666667,
+        "p_value": 0.04273456656933023,
+        "mean_rank": {
+          "rf": 1.0,
+          "scarf": 2.6666666666666665,
+          "xgb": 3.0,
+          "ae": 3.3333333333333335,
+          "iforest": 5.0
+        }
+      }
+    },
+    "PortScan": {
+      "friedman": {
+        "n_blocks": 3,
+        "n_models": 5,
+        "statistic": 11.466666666666669,
+        "p_value": 0.02179089585829388,
+        "mean_rank": {
+          "ae": 1.3333333333333333,
+          "rf": 1.6666666666666667,
+          "scarf": 3.0,
+          "xgb": 4.0,
+          "iforest": 5.0
+        }
+      }
+    },
+    "WebAttack": {
+      "friedman": {
+        "n_blocks": 3,
+        "n_models": 5,
+        "statistic": 9.423728813559322,
+        "p_value": 0.05133826387515767,
+        "mean_rank": {
+          "rf": 1.6666666666666667,
+          "scarf": 1.6666666666666667,
+          "ae": 2.8333333333333335,
+          "iforest": 4.166666666666667,
+          "xgb": 4.666666666666667
+        }
+      }
+    }
+  },
+  "overall": {
+    "friedman_families_as_blocks": {
+      "n_blocks": 7,
+      "n_models": 5,
+      "statistic": 17.27407407407406,
+      "p_value": 0.0017097239795522707,
+      "mean_rank": {
+        "rf": 1.3571428571428572,
+        "scarf": 2.7142857142857144,
+        "xgb": 2.7857142857142856,
+        "ae": 3.4285714285714284,
+        "iforest": 4.714285714285714
+      }
+    }
+  },
+  "rq3_scarf_vs_best": [
+    {
+      "a": "scarf",
+      "b": "ae",
+      "n_pairs": 18,
+      "mean_diff": 0.12962345697133976,
+      "statistic": 41.0,
+      "p_value": 0.05259631513353082,
+      "rank_biserial": 0.52046783625731,
+      "p_holm": 0.05259631513353082
+    },
+    {
+      "a": "scarf",
+      "b": "rf",
+      "n_pairs": 21,
+      "mean_diff": -0.28530756984804695,
+      "statistic": 36.0,
+      "p_value": 0.005719528498654968,
+      "rank_biserial": -0.6883116883116883,
+      "p_holm": 0.011439056997309936
+    }
+  ]
+}

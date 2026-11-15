@@ -1,8 +1,8 @@
 family,n_unseen,mean_udr_ci_width
-Botnet,736,0.0337
-BruteForce,6933,0.0063
-DDoS,95144,0.0017
+Botnet,736,0.0336
+BruteForce,6933,0.0066
+DDoS,95144,0.0014
 DoS,171634,0.0027
-Infiltration,36,0.2509
-PortScan,7810,0.0141
-WebAttack,104,0.1259
+Infiltration,36,0.2474
+PortScan,7810,0.014
+WebAttack,104,0.1253
